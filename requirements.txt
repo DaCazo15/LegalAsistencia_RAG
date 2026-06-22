@@ -1,0 +1,12 @@
+langchain-chroma
+langchain-groq
+langchain-huggingface
+langchain-community
+langchain-text-splitters
+langchain-core
+langchain
+streamlit
+python-dotenv
+chromadb
+pypdf
+torchvision
